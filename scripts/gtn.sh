@@ -1,0 +1,13 @@
+python KD-aware-teacher-training.py \
+--kdtrain sftn \
+--teacher resnet32 \
+--student supernet \
+--n_epochs_t 240 \
+--lr_t 0.05 \
+--bs 128 \
+--dataset CIFAR100 \
+--teacher_lr_sched 150 180 210 \
+--wandb_group 'GROUP_NAME' \
+--wandb_log_name 'LOG_NAME' \
+--wandb_name '0' \
+--stu_save_postfix 123

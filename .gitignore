@@ -1,0 +1,8 @@
+wandb/
+*.pyc
+__pycache__/
+
+Experiments/*
+!Experiments/
+checkpoints/*
+!checkpoints/

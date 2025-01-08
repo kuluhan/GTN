@@ -1,0 +1,14 @@
+python distill-student.py \
+--kdtrain sftn \
+--teacher resnet32 \
+--teacher_path checkpoints/SFTN_teachers/CIFAR100_teacher_resnet32_for_s1.pt \
+--student isolated_normal \
+--student_config_path subnet_configs/s1.json \
+--lr_s 0.05 \
+--n_epochs_s 240 \
+--bs 128 \
+--dataset CIFAR100 \
+--wandb_group 'GROUP_NAME' \
+--wandb_log_name 'LOG_NAME' \
+--wandb_name '0' \
+--stu_save_postfix test123
